@@ -1,0 +1,10 @@
+# A versão do scikit-learn precisa ser a MESMA usada para exportar o modelo
+# (o notebook imprime essa versão na primeira célula).
+scikit-learn==1.10.0
+joblib
+numpy
+pandas
+flask
+flask-cors
+flask-openapi3
+pytest

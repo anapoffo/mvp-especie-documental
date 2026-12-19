@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Identificador de Espécie Documental</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Identificador de Espécie Documental</h1>
+    <p>Cole a ementa de um documento legislativo e o modelo sugere a sua espécie documental.</p>
+  </header>
+
+  <main>
+    <section class="cartao">
+      <label for="ementa">Ementa do documento</label>
+      <textarea id="ementa" rows="6" maxlength="3000"
+        placeholder="Ex.: Solicita ao Ministro de Estado da Saúde informações sobre a compra de vacinas."></textarea>
+      <div class="acoes">
+        <button id="botao-classificar" type="button">Identificar espécie</button>
+        <button id="botao-limpar" type="button" class="secundario">Limpar</button>
+      </div>
+      <p class="aviso">O texto é anonimizado antes da análise e não é armazenado no servidor.</p>
+    </section>
+
+    <section id="resultado" class="cartao oculto" aria-live="polite">
+      <h2>Espécie sugerida</h2>
+      <p id="especie" class="especie"></p>
+      <p class="rotulo">Outras espécies possíveis, em ordem:</p>
+      <ol id="alternativas"></ol>
+    </section>
+
+    <section class="cartao">
+      <h2>Histórico desta sessão</h2>
+      <table>
+        <thead><tr><th>Ementa</th><th>Espécie sugerida</th></tr></thead>
+        <tbody id="historico"></tbody>
+      </table>
+    </section>
+
+    <section class="cartao">
+      <h2>Espécies reconhecidas</h2>
+      <ul id="lista-especies" class="etiquetas"></ul>
+    </section>
+  </main>
+
+  <script src="scripts.js"></script>
+</body>
+</html>

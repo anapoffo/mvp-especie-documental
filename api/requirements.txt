@@ -1,6 +1,6 @@
 # A versão do scikit-learn precisa ser a MESMA usada para exportar o modelo
 # (o notebook imprime essa versão na primeira célula).
-scikit-learn==1.10.0
+scikit-learn==1.6.1
 joblib
 numpy
 pandas

@@ -50,7 +50,7 @@ pip install -r requirements.txt
 python app.py
 ```
 
-A API sobe em `http://127.0.0.1:5000`. A documentação interativa (Swagger) fica em `http://127.0.0.1:5000/openapi`.
+A API sobe em `http://127.0.0.1:5000`. A documentação interativa (Swagger) fica em `http://127.0.0.1:5000/openapi/swagger`.
 
 | Método | Rota | Descrição |
 |---|---|---|

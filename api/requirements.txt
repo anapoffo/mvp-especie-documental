@@ -7,4 +7,5 @@ pandas
 flask
 flask-cors
 flask-openapi3
+flask-openapi3-swagger
 pytest

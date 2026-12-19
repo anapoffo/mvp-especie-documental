@@ -13,7 +13,7 @@ Rolar o Colab mostrando: carga pela URL, seleção das sete espécies, anonimiza
    * "Solicita ao Ministro de Estado da Saúde informações sobre a compra de vacinas." → Requerimento de Informação
    * "Sugere ao Poder Executivo a criação de uma universidade federal no sul do Piauí." → Indicação
    * "Altera a Lei nº 8.069, de 13 de julho de 1990, para dispor sobre a proteção de crianças em ambiente digital." → Projeto de Lei
-4. Mostrar o histórico e, rapidamente, o Swagger em `/openapi`.
+4. Mostrar o histórico e, rapidamente, o Swagger em `/openapi/swagger`.
 
 **2:10 a 2:40. Teste automatizado**
 Rodar `pytest -v` e mostrar os testes passando. Explicar os limites (acurácia e F1 de 0,90, revocação mínima de 0,70) e que um modelo ruim seria barrado.

@@ -40,7 +40,7 @@ Abra `notebook/MVP_especie_documental.ipynb` no Google Colab e execute todas as 
 
 ## Como executar a API
 
-Requer Python 3.10 ou mais recente.
+Requer Python 3.10 a 3.13 (o scikit-learn 1.6.1, mesma versão do Colab, não tem suporte ao Python 3.14).
 
 ```bash
 cd api

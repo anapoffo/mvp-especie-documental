@@ -89,7 +89,3 @@ Mesmo usando dados públicos, o projeto aplica boas práticas de proteção de d
 * **Nada é armazenado:** a API não guarda as ementas recebidas e o log registra apenas a espécie prevista, nunca o texto. O histórico do front-end fica só na memória da página.
 * **Validação de entrada:** o Pydantic exige ementas entre 10 e 3.000 caracteres, e o front-end exibe o texto com `textContent`, o que evita injeção de HTML (XSS).
 * **Limitações e próximos passos:** a pseudonimização por expressões regulares não pega todos os casos (por exemplo, nomes de ministros citados no meio da ementa). Em documentos de um órgão real, com dados de cidadãos (nomes, CPF, endereços), seria preciso usar reconhecimento de entidades nomeadas, mascarar documentos de identificação, controlar o acesso à API com autenticação e restringir o CORS ao domínio do front-end.
-
-## Vídeo
-
-Roteiro sugerido em `ROTEIRO_VIDEO.md` (máximo de 3 minutos).
